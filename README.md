@@ -65,6 +65,7 @@ It demonstrates:
 - Polymorphism
 - Separation of Concerns
 
-## 🧪 Sample Output
+## Sample Output
 <img width="968" height="975" alt="image" src="https://github.com/user-attachments/assets/1a3f78ba-2e15-4289-b3bd-6d3432504d6e" />
+
 <img width="996" height="853" alt="image" src="https://github.com/user-attachments/assets/d4fe54bf-0af5-4460-ac9a-e9ee9d41becf" />
