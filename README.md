@@ -1,21 +1,17 @@
-# 🚗 Fawry Quantum Internship Challenge - Car Factory System
+# Fawry Quantum Internship Challenge - Car Factory System
 
-## 📌 Overview
-This project is an implementation of a Car Factory system using Object-Oriented Programming (OOP) principles in C#.
+## Overview
+This project implements a Car Factory system using Object-Oriented Programming in C#.
 
-It demonstrates the use of design patterns such as:
-- Strategy Pattern
-- Factory Pattern
-- Dependency Injection
-- Composition over Inheritance
-
+It demonstrates:
+- Clean OOP Design
+  
 ---
 
-## 🏗️ System Design
+## System Components
 
-### 🚗 Car
-- Controls the car speed (0 → 200)
-- Delegates behavior to the engine
+### Car
+- Controls car speed (0 to 200)
 - Supports:
   - Start
   - Stop
@@ -25,49 +21,50 @@ It demonstrates the use of design patterns such as:
 
 ---
 
-### ⚙️ Engines
+### Engines
 
-#### 1. GasEngine
-- Traditional fuel-based engine
+#### GasEngine
+- Standard fuel-based engine
 
-#### 2. ElectricEngine
+#### ElectricEngine
 - Electric-powered engine
 
-#### 3. HybridEngine
-- Combines Gas & Electric engines
+#### HybridEngine
+- Combines Gas and Electric engines
 - Behavior:
   - Speed < 50 → Electric Engine
   - Speed ≥ 50 → Gas Engine
-- Uses dynamic switching (Strategy routing)
+- Only one engine runs at a time
 
 ---
 
-### 🏭 CarFactory
-- Responsible for creating cars based on engine type
+### CarFactory
+- Creates Car objects based on engine type
 - Encapsulates object creation logic
 
 ---
 
-## 🧠 Design Patterns Used
-
-### 🔹 Strategy Pattern
-- `IEngine` acts as the strategy interface
-- Different engines provide different behaviors
-
-### 🔹 Factory Pattern
-- `CarFactory` creates cars without exposing creation logic
+## How It Works
+- Car controls speed
+- Engine reacts to speed changes
+- Hybrid engine switches behavior based on speed
+- Factory creates cars with different engines
 
 ---
 
-## ▶️ How to Run
-
+## How to Run
 1. Open the project in Visual Studio
 2. Run the application
-3. The console will demonstrate:
-   - Car operations
-   - Engine switching
-   - Hybrid behavior
+3. Check console output for behavior
 
 ---
 
+## Key Concepts
+- Encapsulation
+- Abstraction
+- Polymorphism
+- Separation of Concerns
+
 ## 🧪 Sample Output
+<img width="968" height="975" alt="image" src="https://github.com/user-attachments/assets/1a3f78ba-2e15-4289-b3bd-6d3432504d6e" />
+<img width="996" height="853" alt="image" src="https://github.com/user-attachments/assets/d4fe54bf-0af5-4460-ac9a-e9ee9d41becf" />
