@@ -1,0 +1,172 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Courses\\Route\\Route_BackEnd\\FawryInternTask\\FawryQuantumInternshipChallengeSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{44FCE796-FD40-480D-A46F-7CB9BD7BC9AC}|FawryQuantumInternshipChallenge\\FawryQuantumInternshipChallenge.csproj|e:\\courses\\route\\route_backend\\fawryinterntask\\fawryquantuminternshipchallengesolution\\fawryquantuminternshipchallenge\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44FCE796-FD40-480D-A46F-7CB9BD7BC9AC}|FawryQuantumInternshipChallenge\\FawryQuantumInternshipChallenge.csproj|solutionrelative:fawryquantuminternshipchallenge\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44FCE796-FD40-480D-A46F-7CB9BD7BC9AC}|FawryQuantumInternshipChallenge\\FawryQuantumInternshipChallenge.csproj|e:\\courses\\route\\route_backend\\fawryinterntask\\fawryquantuminternshipchallengesolution\\fawryquantuminternshipchallenge\\iengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44FCE796-FD40-480D-A46F-7CB9BD7BC9AC}|FawryQuantumInternshipChallenge\\FawryQuantumInternshipChallenge.csproj|solutionrelative:fawryquantuminternshipchallenge\\iengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44FCE796-FD40-480D-A46F-7CB9BD7BC9AC}|FawryQuantumInternshipChallenge\\FawryQuantumInternshipChallenge.csproj|e:\\courses\\route\\route_backend\\fawryinterntask\\fawryquantuminternshipchallengesolution\\fawryquantuminternshipchallenge\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44FCE796-FD40-480D-A46F-7CB9BD7BC9AC}|FawryQuantumInternshipChallenge\\FawryQuantumInternshipChallenge.csproj|solutionrelative:fawryquantuminternshipchallenge\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44FCE796-FD40-480D-A46F-7CB9BD7BC9AC}|FawryQuantumInternshipChallenge\\FawryQuantumInternshipChallenge.csproj|e:\\courses\\route\\route_backend\\fawryinterntask\\fawryquantuminternshipchallengesolution\\fawryquantuminternshipchallenge\\carfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44FCE796-FD40-480D-A46F-7CB9BD7BC9AC}|FawryQuantumInternshipChallenge\\FawryQuantumInternshipChallenge.csproj|solutionrelative:fawryquantuminternshipchallenge\\carfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44FCE796-FD40-480D-A46F-7CB9BD7BC9AC}|FawryQuantumInternshipChallenge\\FawryQuantumInternshipChallenge.csproj|e:\\courses\\route\\route_backend\\fawryinterntask\\fawryquantuminternshipchallengesolution\\fawryquantuminternshipchallenge\\enginetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44FCE796-FD40-480D-A46F-7CB9BD7BC9AC}|FawryQuantumInternshipChallenge\\FawryQuantumInternshipChallenge.csproj|solutionrelative:fawryquantuminternshipchallenge\\enginetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44FCE796-FD40-480D-A46F-7CB9BD7BC9AC}|FawryQuantumInternshipChallenge\\FawryQuantumInternshipChallenge.csproj|e:\\courses\\route\\route_backend\\fawryinterntask\\fawryquantuminternshipchallengesolution\\fawryquantuminternshipchallenge\\engineclasses\\gasengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44FCE796-FD40-480D-A46F-7CB9BD7BC9AC}|FawryQuantumInternshipChallenge\\FawryQuantumInternshipChallenge.csproj|solutionrelative:fawryquantuminternshipchallenge\\engineclasses\\gasengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44FCE796-FD40-480D-A46F-7CB9BD7BC9AC}|FawryQuantumInternshipChallenge\\FawryQuantumInternshipChallenge.csproj|e:\\courses\\route\\route_backend\\fawryinterntask\\fawryquantuminternshipchallengesolution\\fawryquantuminternshipchallenge\\engineclasses\\electricengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44FCE796-FD40-480D-A46F-7CB9BD7BC9AC}|FawryQuantumInternshipChallenge\\FawryQuantumInternshipChallenge.csproj|solutionrelative:fawryquantuminternshipchallenge\\engineclasses\\electricengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44FCE796-FD40-480D-A46F-7CB9BD7BC9AC}|FawryQuantumInternshipChallenge\\FawryQuantumInternshipChallenge.csproj|e:\\courses\\route\\route_backend\\fawryinterntask\\fawryquantuminternshipchallengesolution\\fawryquantuminternshipchallenge\\engineclasses\\hybridengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44FCE796-FD40-480D-A46F-7CB9BD7BC9AC}|FawryQuantumInternshipChallenge\\FawryQuantumInternshipChallenge.csproj|solutionrelative:fawryquantuminternshipchallenge\\engineclasses\\hybridengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HybridEngine.cs",
+              "DocumentMoniker": "E:\\Courses\\Route\\Route_BackEnd\\FawryInternTask\\FawryQuantumInternshipChallengeSolution\\FawryQuantumInternshipChallenge\\EngineClasses\\HybridEngine.cs",
+              "RelativeDocumentMoniker": "FawryQuantumInternshipChallenge\\EngineClasses\\HybridEngine.cs",
+              "ToolTip": "E:\\Courses\\Route\\Route_BackEnd\\FawryInternTask\\FawryQuantumInternshipChallengeSolution\\FawryQuantumInternshipChallenge\\EngineClasses\\HybridEngine.cs",
+              "RelativeToolTip": "FawryQuantumInternshipChallenge\\EngineClasses\\HybridEngine.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T16:16:39.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ElectricEngine.cs",
+              "DocumentMoniker": "E:\\Courses\\Route\\Route_BackEnd\\FawryInternTask\\FawryQuantumInternshipChallengeSolution\\FawryQuantumInternshipChallenge\\EngineClasses\\ElectricEngine.cs",
+              "RelativeDocumentMoniker": "FawryQuantumInternshipChallenge\\EngineClasses\\ElectricEngine.cs",
+              "ToolTip": "E:\\Courses\\Route\\Route_BackEnd\\FawryInternTask\\FawryQuantumInternshipChallengeSolution\\FawryQuantumInternshipChallenge\\EngineClasses\\ElectricEngine.cs",
+              "RelativeToolTip": "FawryQuantumInternshipChallenge\\EngineClasses\\ElectricEngine.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA/wBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T16:16:20.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GasEngine.cs",
+              "DocumentMoniker": "E:\\Courses\\Route\\Route_BackEnd\\FawryInternTask\\FawryQuantumInternshipChallengeSolution\\FawryQuantumInternshipChallenge\\EngineClasses\\GasEngine.cs",
+              "RelativeDocumentMoniker": "FawryQuantumInternshipChallenge\\EngineClasses\\GasEngine.cs",
+              "ToolTip": "E:\\Courses\\Route\\Route_BackEnd\\FawryInternTask\\FawryQuantumInternshipChallengeSolution\\FawryQuantumInternshipChallenge\\EngineClasses\\GasEngine.cs",
+              "RelativeToolTip": "FawryQuantumInternshipChallenge\\EngineClasses\\GasEngine.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAiwBwAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T15:09:07.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EngineType.cs",
+              "DocumentMoniker": "E:\\Courses\\Route\\Route_BackEnd\\FawryInternTask\\FawryQuantumInternshipChallengeSolution\\FawryQuantumInternshipChallenge\\EngineType.cs",
+              "RelativeDocumentMoniker": "FawryQuantumInternshipChallenge\\EngineType.cs",
+              "ToolTip": "E:\\Courses\\Route\\Route_BackEnd\\FawryInternTask\\FawryQuantumInternshipChallengeSolution\\FawryQuantumInternshipChallenge\\EngineType.cs",
+              "RelativeToolTip": "FawryQuantumInternshipChallenge\\EngineType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T16:12:10.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CarFactory.cs",
+              "DocumentMoniker": "E:\\Courses\\Route\\Route_BackEnd\\FawryInternTask\\FawryQuantumInternshipChallengeSolution\\FawryQuantumInternshipChallenge\\CarFactory.cs",
+              "RelativeDocumentMoniker": "FawryQuantumInternshipChallenge\\CarFactory.cs",
+              "ToolTip": "E:\\Courses\\Route\\Route_BackEnd\\FawryInternTask\\FawryQuantumInternshipChallengeSolution\\FawryQuantumInternshipChallenge\\CarFactory.cs",
+              "RelativeToolTip": "FawryQuantumInternshipChallenge\\CarFactory.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T16:10:41.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Car.cs",
+              "DocumentMoniker": "E:\\Courses\\Route\\Route_BackEnd\\FawryInternTask\\FawryQuantumInternshipChallengeSolution\\FawryQuantumInternshipChallenge\\Car.cs",
+              "RelativeDocumentMoniker": "FawryQuantumInternshipChallenge\\Car.cs",
+              "ToolTip": "E:\\Courses\\Route\\Route_BackEnd\\FawryInternTask\\FawryQuantumInternshipChallengeSolution\\FawryQuantumInternshipChallenge\\Car.cs",
+              "RelativeToolTip": "FawryQuantumInternshipChallenge\\Car.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAswEMAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T15:31:42.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IEngine.cs",
+              "DocumentMoniker": "E:\\Courses\\Route\\Route_BackEnd\\FawryInternTask\\FawryQuantumInternshipChallengeSolution\\FawryQuantumInternshipChallenge\\IEngine.cs",
+              "RelativeDocumentMoniker": "FawryQuantumInternshipChallenge\\IEngine.cs",
+              "ToolTip": "E:\\Courses\\Route\\Route_BackEnd\\FawryInternTask\\FawryQuantumInternshipChallengeSolution\\FawryQuantumInternshipChallenge\\IEngine.cs",
+              "RelativeToolTip": "FawryQuantumInternshipChallenge\\IEngine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T15:07:16.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Courses\\Route\\Route_BackEnd\\FawryInternTask\\FawryQuantumInternshipChallengeSolution\\FawryQuantumInternshipChallenge\\Program.cs",
+              "RelativeDocumentMoniker": "FawryQuantumInternshipChallenge\\Program.cs",
+              "ToolTip": "E:\\Courses\\Route\\Route_BackEnd\\FawryInternTask\\FawryQuantumInternshipChallengeSolution\\FawryQuantumInternshipChallenge\\Program.cs",
+              "RelativeToolTip": "FawryQuantumInternshipChallenge\\Program.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAQwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T14:24:29.954Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FawryQuantumInternshipChallenge", "FawryQuantumInternshipChallenge\FawryQuantumInternshipChallenge.csproj", "{44FCE796-FD40-480D-A46F-7CB9BD7BC9AC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{44FCE796-FD40-480D-A46F-7CB9BD7BC9AC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{44FCE796-FD40-480D-A46F-7CB9BD7BC9AC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{44FCE796-FD40-480D-A46F-7CB9BD7BC9AC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{44FCE796-FD40-480D-A46F-7CB9BD7BC9AC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B2ABE962-2D05-4C9B-AB8C-58B5A42FB604}
+	EndGlobalSection
+EndGlobal
